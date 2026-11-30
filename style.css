@@ -1,0 +1,98 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #172033;
+    padding: 15px 5%;
+    flex-wrap: wrap;
+}
+
+nav h2 {
+    color: #38bdf8;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+}
+
+.hero {
+    padding: 80px 20px;
+    background: radial-gradient(
+        ellipse at top, #203a5d, #0f172a
+    );
+}
+
+h1 {
+    font-size: 45px;
+}
+
+span {
+    color: #38bdf8;
+}
+
+section {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+p {
+    color: #b5c3d5;
+    line-height: 1.6;
+}
+
+button {
+    background: #38bdf8;
+    color: #0f172a;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skills div {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#message {
+    color: #38bdf8;
+}
+
+footer {
+    text-align: center;
+    background: #080e1c;
+    padding: 15px;
+}
