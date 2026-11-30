@@ -1,93 +1,55 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Login Page</title>
-
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: linear-gradient(135deg, #4facfe, #2455cc);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            margin: 0;
-        }
-
-        .login-box {
-            background: white;
-            padding: 30px;
-            width: 280px;
-            border-radius: 10px;
-            box-shadow: 0 5px 20px #0002;
-        }
-
-        h2 {
-            text-align: center;
-        }
-
-        input {
-            width: 100%;
-            padding: 10px;
-            margin: 10px 0;
-            border: 1px solid gray;
-            border-radius: 5px;
-            box-sizing: border-box;
-        }
-
-        button {
-            width: 100%;
-            padding: 12px;
-            background: #2563eb;
-            color: white;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-            font-size: 16px;
-        }
-
-        button:hover {
-            background: darkblue;
-        }
-
-        p {
-            text-align: center;
-            font-size: 14px;
-        }
-
-        a {
-            color: blue;
-            text-decoration: none;
-        }
-    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <div class="login-box">
+    <nav>
+        <h2>MyPortfolio.</h2>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
 
-        <h2>Login</h2>
+    <section id="home" class="hero">
+        <p>WELCOME TO MY WORLD</p>
+        <h1>Hello, I'm <span>Alex</span></h1>
+        <p>Student | Developer | Tech Enthusiast</p>
+        <button onclick="explore()">Explore More</button>
+    </section>
 
-        <form method="post">
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I love coding, learning new technologies
+           and creating beautiful websites.</p>
 
-            <label>Username</label>
-            <input type="text" name="username"
-                   placeholder="Enter username" required>
+        <h2>My Skills</h2>
 
-            <label>Password</label>
-            <input type="password" name="password"
-                   placeholder="Enter password" required>
+        <div class="skills">
+            <div>HTML</div>
+            <div>CSS</div>
+            <div>JavaScript</div>
+        </div>
+    </section>
 
-            <button type="submit">Login</button>
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <button onclick="greet()">Say Hello</button>
+        <p id="message"></p>
+    </section>
 
-            <p>Don't have an account?
-                <a href="#">Register</a>
-            </p>
+    <footer>
+        <p>&copy; 2026 My Portfolio</p>
+    </footer>
 
-        </form>
-
-    </div>
+    <script src="script.js"></script>
 
 </body>
 </html>
